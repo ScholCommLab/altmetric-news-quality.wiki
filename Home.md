@@ -3,3 +3,4 @@
 - 01.03.2021 -- started the data collection
 - 09.03.2021 -- finally got the cron job working. automatic collection script running at 6pm everyday
 - 15.03.2021 -- noticed that two of the sources (sciblogs, sciline) haven't been publishing frequently enough.
+- 19.03.2021 -- added three new sources: HealthDay, News Medical, and MedPageToday and started data collection
