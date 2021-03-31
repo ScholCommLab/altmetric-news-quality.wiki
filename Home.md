@@ -5,3 +5,4 @@
 - 15.03.2021 -- noticed that two of the sources (sciblogs, sciline) haven't been publishing frequently enough.
 - 19.03.2021 -- added three new sources: HealthDay, News Medical, and MedPageToday and started data collection
 - 29.03.2021 -- changed popsci RSS feed URL as the old one did not work anymore
+- 31.03.2021 -- frequency of RSS collection has been increased to every 3hrs in order to determine if feeds are capping at 10 entries
