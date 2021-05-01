@@ -8,3 +8,4 @@
 - 31.03.2021 -- frequency of RSS collection has been increased to every 3hrs in order to determine if feeds are capping at 10 entries
 - 31.03.2021 -- `newsmed` was still maxing out with 10 articles. collecting every hour now
 - 12.04.2021 -- `popsci` seems broken. call with juan: decision to write Twitter crawlers for popsci and iflscience
+- 31.04.2021 -- collection server taken down. collection migrated to new machine.
