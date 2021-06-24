@@ -10,3 +10,4 @@
 - 12.04.2021 -- `popsci` seems broken. call with juan: decision to write Twitter crawlers for popsci and iflscience
 - 31.04.2021 -- collection server taken down. collection migrated to new machine.
 - 03.05.2021 -- collection was stopped
+- 23.06.2021 -- final filtering was adjusted (some Spanish articles were missed, major bug in the removing older articles). final sample was created with 100 articles per source.
